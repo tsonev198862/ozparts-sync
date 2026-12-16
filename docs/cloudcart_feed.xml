@@ -58387,7 +58387,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>31.00</price>
     <old_price></old_price>
     <weight>0.12</weight>
-    <quantity>83</quantity>
+    <quantity>86</quantity>
     <images>
       <image>https://3cerp.eu/api/file/EP8415.webp</image>
       <image>https://3cerp.eu/api/file/EP8415_2.webp</image>
@@ -58489,7 +58489,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>62.00</price>
     <old_price></old_price>
     <weight>0.91</weight>
-    <quantity>3</quantity>
+    <quantity>5</quantity>
     <images>
       <image>https://3cerp.eu/api/file/EP8414.webp</image>
     </images>
@@ -58558,7 +58558,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>91.00</price>
     <old_price></old_price>
     <weight>1.27</weight>
-    <quantity>1</quantity>
+    <quantity>3</quantity>
     <images>
       <image>https://3cerp.eu/api/file/EP8413.webp</image>
     </images>
@@ -59352,7 +59352,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>68.00</price>
     <old_price></old_price>
     <weight>0.21</weight>
-    <quantity>1051</quantity>
+    <quantity>1056</quantity>
     <images>
       <image>https://3cerp.eu/api/file/EP8339.webp</image>
       <image>https://3cerp.eu/api/file/EP8339_1.webp</image>
@@ -59438,7 +59438,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>53.00</price>
     <old_price></old_price>
     <weight>0.34</weight>
-    <quantity>140</quantity>
+    <quantity>144</quantity>
     <images>
       <image>https://3cerp.eu/api/file/ep8338.webp</image>
     </images>
@@ -59520,7 +59520,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>70.00</price>
     <old_price></old_price>
     <weight>0.62</weight>
-    <quantity>16</quantity>
+    <quantity>17</quantity>
     <images>
       <image>https://3cerp.eu/api/file/EP8327.webp</image>
       <image>https://3cerp.eu/api/file/EP8327_1.webp</image>
@@ -80569,7 +80569,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>42.00</price>
     <old_price></old_price>
     <weight>1.00</weight>
-    <quantity>93</quantity>
+    <quantity>92</quantity>
     <images>
       <image>https://3cerp.eu/api/file/EP4632.webp</image>
     </images>
@@ -80639,7 +80639,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>101.00</price>
     <old_price></old_price>
     <weight>1.00</weight>
-    <quantity>898</quantity>
+    <quantity>897</quantity>
     <images>
       <image>https://3cerp.eu/api/file/EP4631.webp</image>
     </images>
@@ -126212,7 +126212,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>179.00</price>
     <old_price></old_price>
     <weight>3.78</weight>
-    <quantity>163</quantity>
+    <quantity>167</quantity>
     <images>
       <image>https://3cerp.eu/api/file/9547.webp</image>
     </images>
@@ -128136,7 +128136,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>176.00</price>
     <old_price></old_price>
     <weight>3.10</weight>
-    <quantity>550</quantity>
+    <quantity>533</quantity>
     <images>
       <image>https://3cerp.eu/api/file/9528.webp</image>
     </images>
@@ -128471,7 +128471,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>185.00</price>
     <old_price></old_price>
     <weight>3.86</weight>
-    <quantity>84</quantity>
+    <quantity>85</quantity>
     <images>
       <image>https://3cerp.eu/api/file/9522LT.webp</image>
     </images>
@@ -129778,7 +129778,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>9507</sku>
     <barcode>9341150028850</barcode>
     <title>Pedders Trakryder Foam Cell Shock</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: 2-7 работни дни</strong></p><div itemscope itemtype="https://schema.org/Product" style="text-align: left;">
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: около 3 седмици</strong> — артикулът се доставя по поръчка от завода</p><div itemscope itemtype="https://schema.org/Product" style="text-align: left;">
     <meta itemprop="name" content="Pedders TrakRyder Foam Cell Shock">
     <meta itemprop="brand" content="Pedders">
     <meta itemprop="description" content="Premium Foam Cell shock absorbers with a massive 40mm bore. Engineered for heavy load carrying, towing, and off-road stability. Prevents cavitation.">
@@ -129844,7 +129844,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>166.00</price>
     <old_price></old_price>
     <weight>3.81</weight>
-    <quantity>260</quantity>
+    <quantity>224</quantity>
     <images>
       <image>https://3cerp.eu/api/file/9507.webp</image>
     </images>
@@ -129858,10 +129858,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
         </values>
       </category_property>
       <category_property name="Срок за доставка">
-        <values><value><name>2-7 работни дни</name></value></values>
+        <values><value><name>около 3 седмици</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>Европейски склад</name></value></values>
+        <values><value><name>Заводски склад</name></value></values>
       </category_property>
     </category_properties>
     <brands>
@@ -132977,7 +132977,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>1278.00</price>
     <old_price></old_price>
     <weight>52.56</weight>
-    <quantity>4</quantity>
+    <quantity>3</quantity>
     <images>
       <image>https://3cerp.eu/api/file/919141_new.jpg</image>
       <image>https://3cerp.eu/api/file/HowToMeasure.webp</image>
@@ -138009,7 +138009,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>137.00</price>
     <old_price></old_price>
     <weight>2.80</weight>
-    <quantity>74</quantity>
+    <quantity>76</quantity>
     <images>
       <image>https://3cerp.eu/api/file/9130.webp</image>
     </images>
@@ -139519,7 +139519,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>137.00</price>
     <old_price></old_price>
     <weight>2.92</weight>
-    <quantity>33</quantity>
+    <quantity>37</quantity>
     <images>
       <image>https://3cerp.eu/api/file/9101.webp</image>
     </images>
@@ -139561,7 +139561,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>282.00</price>
     <old_price></old_price>
     <weight>11.16</weight>
-    <quantity>35</quantity>
+    <quantity>36</quantity>
     <images>
       <image>https://3cerp.eu/api/file/909991R.webp</image>
     </images>
@@ -139608,7 +139608,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>282.00</price>
     <old_price></old_price>
     <weight>11.16</weight>
-    <quantity>39</quantity>
+    <quantity>40</quantity>
     <images>
       <image>https://3cerp.eu/api/file/909991L.webp</image>
     </images>
@@ -139655,7 +139655,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>279.00</price>
     <old_price></old_price>
     <weight>10.05</weight>
-    <quantity>34</quantity>
+    <quantity>35</quantity>
     <images>
       <image>https://3cerp.eu/api/file/909990R.webp</image>
     </images>
@@ -139701,7 +139701,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>279.00</price>
     <old_price></old_price>
     <weight>10.01</weight>
-    <quantity>62</quantity>
+    <quantity>63</quantity>
     <images>
       <image>https://3cerp.eu/api/file/909990L.webp</image>
     </images>
@@ -141114,7 +141114,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>297.00</price>
     <old_price></old_price>
     <weight>13.00</weight>
-    <quantity>33</quantity>
+    <quantity>32</quantity>
     <images>
       <image>https://3cerp.eu/api/file/909102R.jpg</image>
     </images>
@@ -141158,7 +141158,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>297.00</price>
     <old_price></old_price>
     <weight>13.00</weight>
-    <quantity>31</quantity>
+    <quantity>30</quantity>
     <images>
       <image>https://3cerp.eu/api/file/909102L.jpg</image>
     </images>
@@ -144321,7 +144321,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>101.00</price>
     <old_price></old_price>
     <weight>1.32</weight>
-    <quantity>126</quantity>
+    <quantity>122</quantity>
     <images>
       <image>https://3cerp.eu/api/file/9031.webp2</image>
     </images>
@@ -185316,7 +185316,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>159.00</price>
     <old_price></old_price>
     <weight>3.50</weight>
-    <quantity>18</quantity>
+    <quantity>17</quantity>
     <images>
       <image>https://3cerp.eu/api/file/8212.webp</image>
       <image>https://3cerp.eu/api/file/8212_1.webp</image>
@@ -192214,7 +192214,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>383.00</price>
     <old_price></old_price>
     <weight>13.00</weight>
-    <quantity>10</quantity>
+    <quantity>8</quantity>
     <images>
       <image>https://3cerp.eu/api/file/807314.webp</image>
     </images>
@@ -192848,7 +192848,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>396.00</price>
     <old_price></old_price>
     <weight>11.78</weight>
-    <quantity>545</quantity>
+    <quantity>549</quantity>
     <images>
       <image>https://3cerp.eu/api/file/807305.webp</image>
     </images>
@@ -193719,7 +193719,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>370.00</price>
     <old_price></old_price>
     <weight>11.20</weight>
-    <quantity>25</quantity>
+    <quantity>27</quantity>
     <images>
       <image>https://3cerp.eu/api/file/807217.webp</image>
     </images>
@@ -194316,7 +194316,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>397.00</price>
     <old_price></old_price>
     <weight>11.30</weight>
-    <quantity>10</quantity>
+    <quantity>12</quantity>
     <images>
       <image>https://3cerp.eu/api/file/807206.webp</image>
     </images>
@@ -200014,7 +200014,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>1989.00</price>
     <old_price></old_price>
     <weight>88.16</weight>
-    <quantity>9</quantity>
+    <quantity>11</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803238.webp</image>
       <image>https://3cerp.eu/api/file/803238_1.webp</image>
@@ -200098,7 +200098,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2280.00</price>
     <old_price></old_price>
     <weight>98.76</weight>
-    <quantity>9</quantity>
+    <quantity>11</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803239.webp</image>
       <image>https://3cerp.eu/api/file/803239_1.webp</image>
@@ -200233,7 +200233,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2344.00</price>
     <old_price></old_price>
     <weight>109.78</weight>
-    <quantity>9</quantity>
+    <quantity>11</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803241.webp</image>
       <image>https://3cerp.eu/api/file/803241_1.webp</image>
@@ -200269,7 +200269,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2345.00</price>
     <old_price></old_price>
     <weight>110.08</weight>
-    <quantity>9</quantity>
+    <quantity>11</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803241.webp</image>
       <image>https://3cerp.eu/api/file/803241_1.webp</image>
@@ -205991,7 +205991,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>512.00</price>
     <old_price></old_price>
     <weight>19.94</weight>
-    <quantity>41</quantity>
+    <quantity>42</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803675B.webp</image>
       <image>https://3cerp.eu/api/file/HowToMeasure.webp</image>
@@ -209159,7 +209159,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2362.00</price>
     <old_price></old_price>
     <weight>110.98</weight>
-    <quantity>13</quantity>
+    <quantity>12</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803616.jpg</image>
       <image>https://3cerp.eu/api/file/HowToMeasure.webp</image>
@@ -210388,7 +210388,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2363.00</price>
     <old_price></old_price>
     <weight>111.38</weight>
-    <quantity>13</quantity>
+    <quantity>12</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803603.jpg</image>
       <image>https://3cerp.eu/api/file/HowToMeasure.webp</image>
@@ -211265,7 +211265,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2362.00</price>
     <old_price></old_price>
     <weight>110.98</weight>
-    <quantity>13</quantity>
+    <quantity>12</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803586.jpg</image>
       <image>https://3cerp.eu/api/file/HowToMeasure.webp</image>
@@ -214160,7 +214160,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>954.00</price>
     <old_price></old_price>
     <weight>29.80</weight>
-    <quantity>6</quantity>
+    <quantity>7</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803506.webp</image>
       <image>https://3cerp.eu/api/file/803506_1.webp</image>
@@ -214209,7 +214209,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>803503</sku>
     <barcode></barcode>
     <title>Pedders 30 mm Lift kit. FWD models</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: уточнява се</strong> — артикулът се доставя по поръчка от завода</p><h1>Комплект за повдигане Pedders 30 мм за Volkswagen Crafter и MAN TGE с предно задвижване</h1>
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: 2-7 работни дни</strong></p><h1>Комплект за повдигане Pedders 30 мм за Volkswagen Crafter и MAN TGE с предно задвижване</h1>
 
 <p>Проектиран за моделите Volkswagen Crafter и MAN TGE с предно задвижване (FWD) (от 2017 г. насам), този комплект за повдигане на окачването увеличава клиренса и осигурява подобрена стабилност на шасито за интензивна търговска експлоатация и пътувания из страната. Системата използва повдигнати предни пружини и задни дистанционни блокове за постигане на повдигане, като запазва фабричните пружини, в комбинация с подобрени амортисьори и удължени свързващи връзки, за да се поддържа правилната геометрия на окачването.</p>
 
@@ -214234,7 +214234,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>933.00</price>
     <old_price></old_price>
     <weight>31.80</weight>
-    <quantity>0</quantity>
+    <quantity>1</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803503.webp</image>
       <image>https://3cerp.eu/api/file/803503_1.webp</image>
@@ -214255,10 +214255,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
         </values>
       </category_property>
       <category_property name="Срок за доставка">
-        <values><value><name>уточнява се</name></value></values>
+        <values><value><name>2-7 работни дни</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>По запитване</name></value></values>
+        <values><value><name>Европейски склад</name></value></values>
       </category_property>
     </category_properties>
     <brands>
@@ -214406,7 +214406,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2227.00</price>
     <old_price></old_price>
     <weight>107.38</weight>
-    <quantity>11</quantity>
+    <quantity>12</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803411_NEW.webp</image>
       <image>https://3cerp.eu/api/file/803411_1.webp</image>
@@ -214721,7 +214721,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2222.00</price>
     <old_price></old_price>
     <weight>99.50</weight>
-    <quantity>18</quantity>
+    <quantity>19</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803410_NEW.webp</image>
       <image>https://3cerp.eu/api/file/803410_1.webp</image>
@@ -215025,7 +215025,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2092.00</price>
     <old_price></old_price>
     <weight>91.10</weight>
-    <quantity>10</quantity>
+    <quantity>11</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803409_NEW.webp</image>
       <image>https://3cerp.eu/api/file/803409_1.webp</image>
@@ -216266,14 +216266,14 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>803374</sku>
     <barcode></barcode>
     <title>Pedders Suspension kit - Toyota Landcruiser 80</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: уточнява се</strong> — артикулът се доставя по поръчка от завода</p>Pedders Suspension kit - Toyota Landcruiser 80]]></description>
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: 2-7 работни дни</strong></p>Pedders Suspension kit - Toyota Landcruiser 80]]></description>
     <category>Uncategorized</category>
     <sub_category></sub_category>
     <manufacturer>Pedders</manufacturer>
     <price>1633.00</price>
     <old_price></old_price>
     <weight>67.66</weight>
-    <quantity>0</quantity>
+    <quantity>1</quantity>
     <images>
       <image>https://3cerp.eu/api/file/Product_Holding_Slide.webp</image>
       <image>https://3cerp.eu/api/file/HowToMeasure.webp</image>
@@ -216287,10 +216287,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <meta_description>Pedders Suspension kit - Toyota Landcruiser 80</meta_description>
     <category_properties>
       <category_property name="Срок за доставка">
-        <values><value><name>уточнява се</name></value></values>
+        <values><value><name>2-7 работни дни</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>По запитване</name></value></values>
+        <values><value><name>Европейски склад</name></value></values>
       </category_property>
     </category_properties>
   </product>
@@ -217229,7 +217229,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>1414.00</price>
     <old_price></old_price>
     <weight>44.76</weight>
-    <quantity>8</quantity>
+    <quantity>9</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803358_1.webp</image>
       <image>https://3cerp.eu/api/file/HowToMeasure.webp</image>
@@ -217665,7 +217665,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>652.00</price>
     <old_price></old_price>
     <weight>18.14</weight>
-    <quantity>6</quantity>
+    <quantity>7</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803345.webp</image>
       <image>https://3cerp.eu/api/file/HowToMeasure.webp</image>
@@ -217854,7 +217854,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>1083.00</price>
     <old_price></old_price>
     <weight>41.40</weight>
-    <quantity>2</quantity>
+    <quantity>3</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803318.webp</image>
       <image>https://3cerp.eu/api/file/803318_1.webp</image>
@@ -219409,14 +219409,14 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>803282</sku>
     <barcode></barcode>
     <title>Pedders Shock Fitting Kit</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: уточнява се</strong> — артикулът се доставя по поръчка от завода</p><div class="prd-desc-wrapper">        <div class="prd-desc-sub-wrap">                <h2 class="prd-desc-title">Комплект за монтаж на амортисьори Pedders – за ЕДИН амортисьор</h2>                <p class="prd-desc-body">Всички части, от които може да се нуждаете при подмяна на пружини и амортисьори<br>Комплектът за монтаж на амортисьори Pedders включва всички части, необходими при подмяна на пружини или амортисьори на вашия Subaru.</p>                <h3 class="prd-desc-key-feats">Основни характеристики</h3>                <ul class="prd-desc-list">                        <li>Качествени компоненти, които възстановяват окачването на автомобила ви до състоянието „като ново“.</li>                        <li>Конкурентна цена в сравнение с оригиналните части.</li>                        <li>Всичко това е подкрепено от нашата 2-годишна гаранция / 40 000 км</li>                </ul>                <h3 class="prd-desc-info">Информация за височината на автомобила</h3>                <p class="prd-desc-info-txt"></p>                <h3 class="prd-desc-info"></h3></div></div>]]></description>
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: 2-7 работни дни</strong></p><div class="prd-desc-wrapper">        <div class="prd-desc-sub-wrap">                <h2 class="prd-desc-title">Комплект за монтаж на амортисьори Pedders – за ЕДИН амортисьор</h2>                <p class="prd-desc-body">Всички части, от които може да се нуждаете при подмяна на пружини и амортисьори<br>Комплектът за монтаж на амортисьори Pedders включва всички части, необходими при подмяна на пружини или амортисьори на вашия Subaru.</p>                <h3 class="prd-desc-key-feats">Основни характеристики</h3>                <ul class="prd-desc-list">                        <li>Качествени компоненти, които възстановяват окачването на автомобила ви до състоянието „като ново“.</li>                        <li>Конкурентна цена в сравнение с оригиналните части.</li>                        <li>Всичко това е подкрепено от нашата 2-годишна гаранция / 40 000 км</li>                </ul>                <h3 class="prd-desc-info">Информация за височината на автомобила</h3>                <p class="prd-desc-info-txt"></p>                <h3 class="prd-desc-info"></h3></div></div>]]></description>
     <category>Окачване</category>
     <sub_category>Тампон заден амортисьор</sub_category>
     <manufacturer>Pedders</manufacturer>
     <price>117.00</price>
     <old_price></old_price>
     <weight>2.60</weight>
-    <quantity>0</quantity>
+    <quantity>1</quantity>
     <images>
       <image>https://3cerp.eu/api/file/Product_Holding_Slide.webp</image>
       <image>https://3cerp.eu/api/file/HowToMeasure.webp</image>
@@ -219433,10 +219433,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
         </values>
       </category_property>
       <category_property name="Срок за доставка">
-        <values><value><name>уточнява се</name></value></values>
+        <values><value><name>2-7 работни дни</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>По запитване</name></value></values>
+        <values><value><name>Европейски склад</name></value></values>
       </category_property>
     </category_properties>
     <brands>
@@ -220859,7 +220859,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2248.00</price>
     <old_price></old_price>
     <weight>90.96</weight>
-    <quantity>4</quantity>
+    <quantity>3</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803251.webp</image>
       <image>https://3cerp.eu/api/file/803251_1.webp</image>
@@ -220910,7 +220910,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2283.00</price>
     <old_price></old_price>
     <weight>112.56</weight>
-    <quantity>4</quantity>
+    <quantity>3</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803250.webp</image>
       <image>https://3cerp.eu/api/file/803250_1.webp</image>
@@ -220961,7 +220961,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2080.00</price>
     <old_price></old_price>
     <weight>108.78</weight>
-    <quantity>7</quantity>
+    <quantity>8</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803249_NEW.webp</image>
       <image>https://3cerp.eu/api/file/803249_1.webp</image>
@@ -221109,7 +221109,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2052.00</price>
     <old_price></old_price>
     <weight>101.14</weight>
-    <quantity>7</quantity>
+    <quantity>8</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803246_NEW.webp</image>
       <image>https://3cerp.eu/api/file/807217.webp</image>
@@ -221258,7 +221258,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>1816.00</price>
     <old_price></old_price>
     <weight>86.34</weight>
-    <quantity>7</quantity>
+    <quantity>8</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803243_NEW.webp</image>
       <image>https://3cerp.eu/api/file/807217.webp</image>
@@ -221608,7 +221608,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2344.00</price>
     <old_price></old_price>
     <weight>109.78</weight>
-    <quantity>9</quantity>
+    <quantity>11</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803241.webp</image>
       <image>https://3cerp.eu/api/file/803241_1.webp</image>
@@ -221769,7 +221769,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2345.00</price>
     <old_price></old_price>
     <weight>110.08</weight>
-    <quantity>9</quantity>
+    <quantity>11</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803241.webp</image>
       <image>https://3cerp.eu/api/file/803241_1.webp</image>
@@ -222289,7 +222289,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2279.00</price>
     <old_price></old_price>
     <weight>98.46</weight>
-    <quantity>9</quantity>
+    <quantity>11</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803239.webp</image>
       <image>https://3cerp.eu/api/file/803239_1.webp</image>
@@ -222438,7 +222438,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>2280.00</price>
     <old_price></old_price>
     <weight>98.76</weight>
-    <quantity>9</quantity>
+    <quantity>11</quantity>
     <images>
       <image>https://3cerp.eu/api/file/pedders-803239.webp</image>
       <image>https://3cerp.eu/api/file/EP8339_3.webp</image>
@@ -222522,7 +222522,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>1988.00</price>
     <old_price></old_price>
     <weight>87.86</weight>
-    <quantity>9</quantity>
+    <quantity>11</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803238.webp</image>
       <image>https://3cerp.eu/api/file/803238_1.webp</image>
@@ -222669,7 +222669,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>1989.00</price>
     <old_price></old_price>
     <weight>88.16</weight>
-    <quantity>9</quantity>
+    <quantity>11</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803238.webp</image>
       <image>https://3cerp.eu/api/file/803238_1.webp</image>
@@ -222990,7 +222990,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>1077.00</price>
     <old_price></old_price>
     <weight>37.70</weight>
-    <quantity>5</quantity>
+    <quantity>6</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803226.webp</image>
       <image>https://3cerp.eu/api/file/129158.webp</image>
@@ -223037,7 +223037,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>780.00</price>
     <old_price></old_price>
     <weight>12.52</weight>
-    <quantity>23</quantity>
+    <quantity>25</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803225.webp</image>
       <image>https://3cerp.eu/api/file/803225_1.webp</image>
@@ -223715,7 +223715,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>386.00</price>
     <old_price></old_price>
     <weight>12.16</weight>
-    <quantity>1</quantity>
+    <quantity>2</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803205.webp</image>
       <image>https://3cerp.eu/api/file/803205_1.webp</image>
@@ -223760,7 +223760,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>1348.00</price>
     <old_price></old_price>
     <weight>47.48</weight>
-    <quantity>4</quantity>
+    <quantity>5</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803203.webp</image>
       <image>https://3cerp.eu/api/file/803203_1.webp</image>
@@ -223809,7 +223809,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>1342.00</price>
     <old_price></old_price>
     <weight>47.46</weight>
-    <quantity>4</quantity>
+    <quantity>5</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803202.webp</image>
       <image>https://3cerp.eu/api/file/803202_1.webp</image>
@@ -223858,7 +223858,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>1365.00</price>
     <old_price></old_price>
     <weight>46.32</weight>
-    <quantity>4</quantity>
+    <quantity>5</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803201.webp</image>
       <image>https://3cerp.eu/api/file/803201_1.webp</image>
@@ -223907,7 +223907,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>1358.00</price>
     <old_price></old_price>
     <weight>46.30</weight>
-    <quantity>4</quantity>
+    <quantity>5</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803200.webp</image>
       <image>https://3cerp.eu/api/file/803200_1.webp</image>
@@ -225839,7 +225839,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>803158</sku>
     <barcode></barcode>
     <title>Pedders Усилен Load Carrying and Towing Комплект окачване. With Assembled struts. Toyota Hilux Mk6 and 7</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: уточнява се</strong> — артикулът се доставя по поръчка от завода</p><!DOCTYPE html>
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: 2-7 работни дни</strong></p><!DOCTYPE html>
 <html lang="en">
 <head>
  <meta charset="UTF-8" />
@@ -225883,7 +225883,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>1949.00</price>
     <old_price></old_price>
     <weight>87.99</weight>
-    <quantity>0</quantity>
+    <quantity>1</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803158.webp</image>
       <image>https://3cerp.eu/api/file/803158_1.webp</image>
@@ -225904,10 +225904,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
         </values>
       </category_property>
       <category_property name="Срок за доставка">
-        <values><value><name>уточнява се</name></value></values>
+        <values><value><name>2-7 работни дни</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>По запитване</name></value></values>
+        <values><value><name>Европейски склад</name></value></values>
       </category_property>
     </category_properties>
     <brands>
@@ -227207,7 +227207,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>1729.00</price>
     <old_price></old_price>
     <weight>90.12</weight>
-    <quantity>9</quantity>
+    <quantity>11</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803122.webp</image>
       <image>https://3cerp.eu/api/file/803122_1.webp</image>
@@ -228412,7 +228412,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>625.00</price>
     <old_price></old_price>
     <weight>17.14</weight>
-    <quantity>6</quantity>
+    <quantity>7</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803084.webp</image>
       <image>https://3cerp.eu/api/file/803084_1.webp</image>
@@ -230505,7 +230505,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>1121.00</price>
     <old_price></old_price>
     <weight>42.39</weight>
-    <quantity>12</quantity>
+    <quantity>13</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803035.webp</image>
       <image>https://3cerp.eu/api/file/803035_1.webp</image>
@@ -231152,7 +231152,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>390.00</price>
     <old_price></old_price>
     <weight>6.26</weight>
-    <quantity>47</quantity>
+    <quantity>51</quantity>
     <images>
       <image>https://3cerp.eu/api/file/803275B.webp</image>
     </images>
@@ -235154,7 +235154,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>7901</sku>
     <barcode>9341150012682</barcode>
     <title>Pedders Усилен Винтова пружина</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: около 3 седмици</strong> — артикулът се доставя по поръчка от завода</p><div itemscope itemtype="https://schema.org/Product" style="text-align: left;">
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: уточнява се</strong> — артикулът се доставя по поръчка от завода</p><div itemscope itemtype="https://schema.org/Product" style="text-align: left;">
     <meta itemprop="name" content="Pedders Premium Coil Springs">
     <meta itemprop="brand" content="Pedders">
     <meta itemprop="description" content="Premium Pedders Coil Springs built to ISO 9001 standards. Unrivaled handling, stability, and load carrying. Available for standard, raised, and lowered applications.">
@@ -235207,7 +235207,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>108.00</price>
     <old_price></old_price>
     <weight>3.26</weight>
-    <quantity>2</quantity>
+    <quantity>0</quantity>
     <images>
       <image>https://3cerp.eu/api/file/Product_Holding_Slide.webp</image>
     </images>
@@ -235221,10 +235221,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
         </values>
       </category_property>
       <category_property name="Срок за доставка">
-        <values><value><name>около 3 седмици</name></value></values>
+        <values><value><name>уточнява се</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>Заводски склад</name></value></values>
+        <values><value><name>По запитване</name></value></values>
       </category_property>
     </category_properties>
     <brands>
@@ -251363,7 +251363,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>192.00</price>
     <old_price></old_price>
     <weight>3.00</weight>
-    <quantity>175</quantity>
+    <quantity>174</quantity>
     <images>
       <image>https://3cerp.eu/api/file/75300.jpg</image>
     </images>
@@ -322982,7 +322982,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>281.00</price>
     <old_price></old_price>
     <weight>23.70</weight>
-    <quantity>114</quantity>
+    <quantity>10</quantity>
     <images>
       <image>https://3cerp.eu/api/file/6293.webp</image>
     </images>
@@ -323340,7 +323340,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>345.00</price>
     <old_price></old_price>
     <weight>30.00</weight>
-    <quantity>24</quantity>
+    <quantity>16</quantity>
     <images>
       <image>https://3cerp.eu/api/file/pedders-6284.webp</image>
     </images>
@@ -323465,7 +323465,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>6281</sku>
     <barcode>9341150066753</barcode>
     <title>Pedders Trakryder Листова пружина</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: около 3 седмици</strong> — артикулът се доставя по поръчка от завода</p><div itemscope itemtype="https://schema.org/Product" style="text-align: left;">
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: уточнява се</strong> — артикулът се доставя по поръчка от завода</p><div itemscope itemtype="https://schema.org/Product" style="text-align: left;">
     <meta itemprop="name" content="Pedders Heavy Duty Leaf Springs">
     <meta itemprop="brand" content="Pedders">
     <meta itemprop="description" content="Pedders replacement leaf spring packs for heavy duty load carrying and towing. Constructed from high grade steel for absolute durability and performance.">
@@ -323516,7 +323516,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>391.00</price>
     <old_price></old_price>
     <weight>29.30</weight>
-    <quantity>37</quantity>
+    <quantity>0</quantity>
     <images>
       <image>https://3cerp.eu/api/file/6281.webp</image>
     </images>
@@ -323530,10 +323530,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
         </values>
       </category_property>
       <category_property name="Срок за доставка">
-        <values><value><name>около 3 седмици</name></value></values>
+        <values><value><name>уточнява се</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>Заводски склад</name></value></values>
+        <values><value><name>По запитване</name></value></values>
       </category_property>
     </category_properties>
     <brands>
@@ -323602,7 +323602,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>287.00</price>
     <old_price></old_price>
     <weight>26.90</weight>
-    <quantity>101</quantity>
+    <quantity>53</quantity>
     <images>
       <image>https://3cerp.eu/api/file/6280.webp</image>
     </images>
@@ -324404,7 +324404,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>291.00</price>
     <old_price></old_price>
     <weight>23.90</weight>
-    <quantity>30</quantity>
+    <quantity>18</quantity>
     <images>
       <image>https://3cerp.eu/api/file/6263.webp</image>
     </images>
@@ -326160,7 +326160,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>283.00</price>
     <old_price></old_price>
     <weight>27.00</weight>
-    <quantity>51</quantity>
+    <quantity>29</quantity>
     <images>
       <image>https://3cerp.eu/api/file/6230.webp</image>
     </images>
@@ -333973,7 +333973,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>294.00</price>
     <old_price></old_price>
     <weight>24.90</weight>
-    <quantity>77</quantity>
+    <quantity>76</quantity>
     <images>
       <image>https://3cerp.eu/api/file/6206.webp</image>
     </images>
@@ -334734,7 +334734,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>254.00</price>
     <old_price></old_price>
     <weight>22.00</weight>
-    <quantity>1159</quantity>
+    <quantity>1149</quantity>
     <images>
       <image>https://3cerp.eu/api/file/6203.webp</image>
     </images>
@@ -343576,14 +343576,14 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>585030</sku>
     <barcode>9341150068306</barcode>
     <title>Pedders Амортисьорна стойка Тампон</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: около 3 седмици</strong> — артикулът се доставя по поръчка от завода</p><h3>Горни опори на амортисьора</h3><p>Монтажните плочи за амортисьори се използват често в окачванията с амортисьори тип Макферсън и служат за закрепване на амортисьора към шасито.</p><p>Горните опори за предните амортисьори се продават поотделно.</p><p>Идеални са за предварително сглобяване на амортисьори или просто за подмяна на стари, износени опори. Където е възможно, тези опори са препроектирани с по-големи и по-здрави втулки с по-дебели шайби от фабричните, за да бъдат по-издръжливи.</p><h3>Характеристики и предимства</h3><ul><li>Здрава конструкция</li><li>Директно OE монтиране</li><li>Достъпна цена</li></ul><br><iframe width="600" height="368" src="https://www.youtube.com/embed/MQAErm_7r0M" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>]]></description>
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: 2-7 работни дни</strong></p><h3>Горни опори на амортисьора</h3><p>Монтажните плочи за амортисьори се използват често в окачванията с амортисьори тип Макферсън и служат за закрепване на амортисьора към шасито.</p><p>Горните опори за предните амортисьори се продават поотделно.</p><p>Идеални са за предварително сглобяване на амортисьори или просто за подмяна на стари, износени опори. Където е възможно, тези опори са препроектирани с по-големи и по-здрави втулки с по-дебели шайби от фабричните, за да бъдат по-издръжливи.</p><h3>Характеристики и предимства</h3><ul><li>Здрава конструкция</li><li>Директно OE монтиране</li><li>Достъпна цена</li></ul><br><iframe width="600" height="368" src="https://www.youtube.com/embed/MQAErm_7r0M" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>]]></description>
     <category>Окачване</category>
     <sub_category>Тампон преден амортисьор</sub_category>
     <manufacturer>Pedders</manufacturer>
     <price>89.00</price>
     <old_price></old_price>
     <weight>1.00</weight>
-    <quantity>66</quantity>
+    <quantity>68</quantity>
     <images>
       <image>https://3cerp.eu/api/file/585030.jpg</image>
     </images>
@@ -343597,10 +343597,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
         </values>
       </category_property>
       <category_property name="Срок за доставка">
-        <values><value><name>около 3 седмици</name></value></values>
+        <values><value><name>2-7 работни дни</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>Заводски склад</name></value></values>
+        <values><value><name>Европейски склад</name></value></values>
       </category_property>
     </category_properties>
     <brands>
@@ -344356,7 +344356,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>62.00</price>
     <old_price></old_price>
     <weight>1.10</weight>
-    <quantity>7</quantity>
+    <quantity>11</quantity>
     <images>
       <image>https://3cerp.eu/api/file/585014.webp</image>
     </images>
@@ -349001,7 +349001,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>98.00</price>
     <old_price></old_price>
     <weight>0.50</weight>
-    <quantity>142</quantity>
+    <quantity>144</quantity>
     <images>
       <image>https://3cerp.eu/api/file/580096.webp</image>
     </images>
@@ -351169,7 +351169,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>60.00</price>
     <old_price></old_price>
     <weight>1.00</weight>
-    <quantity>504</quantity>
+    <quantity>508</quantity>
     <images>
       <image>https://3cerp.eu/api/file/580053.webp</image>
     </images>
@@ -357231,7 +357231,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>8.00</price>
     <old_price></old_price>
     <weight>0.02</weight>
-    <quantity>223</quantity>
+    <quantity>236</quantity>
     <images>
       <image>https://3cerp.eu/api/file/540501.webp</image>
     </images>
@@ -369940,7 +369940,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>20.00</price>
     <old_price></old_price>
     <weight>0.18</weight>
-    <quantity>58</quantity>
+    <quantity>61</quantity>
     <images>
       <image>https://3cerp.eu/api/file/540024.webp</image>
     </images>
@@ -373628,14 +373628,14 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>5116</sku>
     <barcode>9341150095265</barcode>
     <title>Pedders Заден Lateral Arm/Toe Link</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: около 3 седмици</strong> — артикулът се доставя по поръчка от завода</p><div ><div >Свързваща връзка за предния мост на Pedders</div></div>]]></description>
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: уточнява се</strong> — артикулът се доставя по поръчка от завода</p><div ><div >Свързваща връзка за предния мост на Pedders</div></div>]]></description>
     <category>Uncategorized</category>
     <sub_category></sub_category>
     <manufacturer>Pedders</manufacturer>
     <price>42.00</price>
     <old_price></old_price>
     <weight>4.00</weight>
-    <quantity>20</quantity>
+    <quantity>0</quantity>
     <images>
       <image>https://3cerp.eu/api/file/Product_Holding_Slide.webp</image>
     </images>
@@ -373644,10 +373644,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <meta_description>Pedders Заден Lateral Arm/Toe Link</meta_description>
     <category_properties>
       <category_property name="Срок за доставка">
-        <values><value><name>около 3 седмици</name></value></values>
+        <values><value><name>уточнява се</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>Заводски склад</name></value></values>
+        <values><value><name>По запитване</name></value></values>
       </category_property>
     </category_properties>
   </product>
@@ -373657,14 +373657,14 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>5115</sku>
     <barcode>9341150093995</barcode>
     <title>Заден upper adjustable (camber) control arm</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: около 3 седмици</strong> — артикулът се доставя по поръчка от завода</p>Заден upper adjustable (camber) control arm]]></description>
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: уточнява се</strong> — артикулът се доставя по поръчка от завода</p>Заден upper adjustable (camber) control arm]]></description>
     <category>Uncategorized</category>
     <sub_category></sub_category>
     <manufacturer>Pedders</manufacturer>
     <price>174.00</price>
     <old_price></old_price>
     <weight>0.50</weight>
-    <quantity>105</quantity>
+    <quantity>0</quantity>
     <images>
       <image>https://3cerp.eu/api/file/5115.webp</image>
     </images>
@@ -373673,10 +373673,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <meta_description>Заден upper adjustable (camber) control arm</meta_description>
     <category_properties>
       <category_property name="Срок за доставка">
-        <values><value><name>около 3 седмици</name></value></values>
+        <values><value><name>уточнява се</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>Заводски склад</name></value></values>
+        <values><value><name>По запитване</name></value></values>
       </category_property>
     </category_properties>
   </product>
@@ -376171,14 +376171,14 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>5077</sku>
     <barcode>9341150093759</barcode>
     <title>Anti-roll bar mount extension</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: около 3 седмици</strong> — артикулът се доставя по поръчка от завода</p>Anti-roll bar mount extension]]></description>
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: уточнява се</strong> — артикулът се доставя по поръчка от завода</p>Anti-roll bar mount extension]]></description>
     <category>Uncategorized</category>
     <sub_category></sub_category>
     <manufacturer>Pedders</manufacturer>
     <price>43.00</price>
     <old_price></old_price>
     <weight>1.03</weight>
-    <quantity>5</quantity>
+    <quantity>0</quantity>
     <images>
       <image>https://3cerp.eu/api/file/Product_Holding_Slide.webp</image>
     </images>
@@ -376187,10 +376187,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <meta_description>Anti-roll bar mount extension</meta_description>
     <category_properties>
       <category_property name="Срок за доставка">
-        <values><value><name>около 3 седмици</name></value></values>
+        <values><value><name>уточнява се</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>Заводски склад</name></value></values>
+        <values><value><name>По запитване</name></value></values>
       </category_property>
     </category_properties>
   </product>
@@ -376251,7 +376251,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>64.00</price>
     <old_price></old_price>
     <weight>0.50</weight>
-    <quantity>27</quantity>
+    <quantity>28</quantity>
     <images>
       <image>https://3cerp.eu/api/file/5075.webp</image>
     </images>
@@ -376322,14 +376322,14 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>5069</sku>
     <barcode>9341150088403</barcode>
     <title></title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: около 3 седмици</strong> — артикулът се доставя по поръчка от завода</p>]]></description>
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: уточнява се</strong> — артикулът се доставя по поръчка от завода</p>]]></description>
     <category>Uncategorized</category>
     <sub_category></sub_category>
     <manufacturer>Pedders</manufacturer>
     <price>29.00</price>
     <old_price></old_price>
     <weight>0.10</weight>
-    <quantity>5</quantity>
+    <quantity>0</quantity>
     <images>
       <image>https://3cerp.eu/api/file/Product_Holding_Slide.webp</image>
     </images>
@@ -376338,10 +376338,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <meta_description></meta_description>
     <category_properties>
       <category_property name="Срок за доставка">
-        <values><value><name>около 3 седмици</name></value></values>
+        <values><value><name>уточнява се</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>Заводски склад</name></value></values>
+        <values><value><name>По запитване</name></value></values>
       </category_property>
     </category_properties>
   </product>
@@ -376394,7 +376394,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>5067</sku>
     <barcode>9341150088380</barcode>
     <title>TrakRyder eXtreme Upper Носач Protective Cap</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: около 3 седмици</strong> — артикулът се доставя по поръчка от завода</p><h3>Горни рамена TrakRyder eXtreme</h3>
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: уточнява се</strong> — артикулът се доставя по поръчка от завода</p><h3>Горни рамена TrakRyder eXtreme</h3>
 
 <p>Гамата TrakRyder eXtreme горни рамена на Pedders е проектирана да разреши проблемите, свързани с независимото предно окачване на повдигнати автомобили, и е изработена от тръби от въглеродна стомана за оптимална здравина и издръжливост.</p>
 
@@ -376421,7 +376421,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>25.00</price>
     <old_price></old_price>
     <weight>0.07</weight>
-    <quantity>10</quantity>
+    <quantity>0</quantity>
     <images>
       <image>https://3cerp.eu/api/file/5067.webp</image>
     </images>
@@ -376435,10 +376435,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
         </values>
       </category_property>
       <category_property name="Срок за доставка">
-        <values><value><name>около 3 седмици</name></value></values>
+        <values><value><name>уточнява се</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>Заводски склад</name></value></values>
+        <values><value><name>По запитване</name></value></values>
       </category_property>
     </category_properties>
     <brands>
@@ -376601,7 +376601,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>40.00</price>
     <old_price></old_price>
     <weight>0.25</weight>
-    <quantity>1111</quantity>
+    <quantity>10</quantity>
     <images>
       <image>https://3cerp.eu/api/file/5062.webp</image>
     </images>
@@ -376750,7 +376750,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>25.00</price>
     <old_price></old_price>
     <weight>0.15</weight>
-    <quantity>138</quantity>
+    <quantity>17</quantity>
     <images>
       <image>https://3cerp.eu/api/file/5056.webp</image>
     </images>
@@ -377259,14 +377259,14 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>5038</sku>
     <barcode>9341150034172</barcode>
     <title>5038 SUBARU Kit</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: около 3 седмици</strong> — артикулът се доставя по поръчка от завода</p><div ><div >Комплект SUBARU</div></div>]]></description>
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: уточнява се</strong> — артикулът се доставя по поръчка от завода</p><div ><div >Комплект SUBARU</div></div>]]></description>
     <category>Пружини и амортисьори</category>
     <sub_category>Заден амортисьор</sub_category>
     <manufacturer>Pedders</manufacturer>
     <price>141.00</price>
     <old_price></old_price>
     <weight>1.00</weight>
-    <quantity>11</quantity>
+    <quantity>0</quantity>
     <images>
       <image>https://3cerp.eu/api/file/Product_Holding_Slide.webp</image>
     </images>
@@ -377280,10 +377280,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
         </values>
       </category_property>
       <category_property name="Срок за доставка">
-        <values><value><name>около 3 седмици</name></value></values>
+        <values><value><name>уточнява се</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>Заводски склад</name></value></values>
+        <values><value><name>По запитване</name></value></values>
       </category_property>
     </category_properties>
     <brands>
@@ -384827,7 +384827,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>440.00</price>
     <old_price></old_price>
     <weight>16.14</weight>
-    <quantity>113</quantity>
+    <quantity>119</quantity>
     <images>
       <image>https://3cerp.eu/api/file/4722.webp3</image>
     </images>
@@ -388152,7 +388152,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>29.00</price>
     <old_price></old_price>
     <weight>0.30</weight>
-    <quantity>358</quantity>
+    <quantity>357</quantity>
     <images>
       <image>https://3cerp.eu/api/file/458014.webp</image>
     </images>
@@ -389743,7 +389743,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>10.00</price>
     <old_price></old_price>
     <weight>0.56</weight>
-    <quantity>234</quantity>
+    <quantity>242</quantity>
     <images>
       <image>https://3cerp.eu/api/file/4395.webp</image>
     </images>
@@ -392042,7 +392042,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>14.00</price>
     <old_price></old_price>
     <weight>0.64</weight>
-    <quantity>385</quantity>
+    <quantity>381</quantity>
     <images>
       <image>https://3cerp.eu/api/file/4371.webp</image>
     </images>
@@ -409877,7 +409877,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>35.00</price>
     <old_price></old_price>
     <weight>0.80</weight>
-    <quantity>227</quantity>
+    <quantity>230</quantity>
     <images>
       <image>https://3cerp.eu/api/file/4347.webp</image>
     </images>
@@ -410547,7 +410547,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>18.00</price>
     <old_price></old_price>
     <weight>0.64</weight>
-    <quantity>11080</quantity>
+    <quantity>11072</quantity>
     <images>
       <image>https://3cerp.eu/api/file/434005.webp</image>
     </images>
@@ -412278,7 +412278,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>42.00</price>
     <old_price></old_price>
     <weight>0.38</weight>
-    <quantity>26</quantity>
+    <quantity>28</quantity>
     <images>
       <image>https://3cerp.eu/api/file/4316.webp</image>
     </images>
@@ -420398,7 +420398,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>34.00</price>
     <old_price></old_price>
     <weight>0.18</weight>
-    <quantity>97</quantity>
+    <quantity>95</quantity>
     <images>
       <image>https://3cerp.eu/api/file/424262.webp</image>
     </images>
@@ -425317,7 +425317,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>412114</sku>
     <barcode>9341150125733</barcode>
     <title>Pedders CV Shaft</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: 2-7 работни дни</strong></p><!DOCTYPE html>
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: около 3 седмици</strong> — артикулът се доставя по поръчка от завода</p><!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -425363,7 +425363,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>402.00</price>
     <old_price></old_price>
     <weight>10.00</weight>
-    <quantity>6</quantity>
+    <quantity>5</quantity>
     <images>
       <image>https://3cerp.eu/api/file/412114.jpg</image>
     </images>
@@ -425377,10 +425377,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
         </values>
       </category_property>
       <category_property name="Срок за доставка">
-        <values><value><name>2-7 работни дни</name></value></values>
+        <values><value><name>около 3 седмици</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>Европейски склад</name></value></values>
+        <values><value><name>Заводски склад</name></value></values>
       </category_property>
     </category_properties>
     <brands>
@@ -427265,7 +427265,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>249.00</price>
     <old_price></old_price>
     <weight>9.10</weight>
-    <quantity>51</quantity>
+    <quantity>53</quantity>
     <images>
       <image>https://3cerp.eu/api/file/410181.webp</image>
     </images>
@@ -461523,7 +461523,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>112.00</price>
     <old_price></old_price>
     <weight>2.90</weight>
-    <quantity>23</quantity>
+    <quantity>31</quantity>
     <images>
       <image>https://3cerp.eu/api/file/2938.webp</image>
     </images>
@@ -467053,7 +467053,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>130.00</price>
     <old_price></old_price>
     <weight>5.68</weight>
-    <quantity>6</quantity>
+    <quantity>10</quantity>
     <images>
       <image>https://3cerp.eu/api/file/290170.webp</image>
     </images>
@@ -467992,7 +467992,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>290081</sku>
     <barcode>9341150058727</barcode>
     <title>Pedders Trakryder Винтова пружина</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: около 3 седмици</strong> — артикулът се доставя по поръчка от завода</p><div itemscope itemtype="https://schema.org/Product" style="text-align: left;">
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: 2-7 работни дни</strong></p><div itemscope itemtype="https://schema.org/Product" style="text-align: left;">
     <meta itemprop="name" content="Pedders Premium Coil Springs">
     <meta itemprop="brand" content="Pedders">
     <meta itemprop="description" content="Premium Pedders Coil Springs built to ISO 9001 standards. Unrivaled handling, stability, and load carrying. Available for standard, raised, and lowered applications.">
@@ -468045,7 +468045,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>227.00</price>
     <old_price></old_price>
     <weight>14.54</weight>
-    <quantity>37</quantity>
+    <quantity>39</quantity>
     <images>
       <image>https://3cerp.eu/api/file/290081_2.jpg</image>
     </images>
@@ -468059,10 +468059,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
         </values>
       </category_property>
       <category_property name="Срок за доставка">
-        <values><value><name>около 3 седмици</name></value></values>
+        <values><value><name>2-7 работни дни</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>Заводски склад</name></value></values>
+        <values><value><name>Европейски склад</name></value></values>
       </category_property>
     </category_properties>
     <brands>
@@ -468135,7 +468135,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>221.00</price>
     <old_price></old_price>
     <weight>11.37</weight>
-    <quantity>46</quantity>
+    <quantity>50</quantity>
     <images>
       <image>https://3cerp.eu/api/file/290080.jpg</image>
     </images>
@@ -472741,7 +472741,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>117.00</price>
     <old_price></old_price>
     <weight>5.00</weight>
-    <quantity>8</quantity>
+    <quantity>10</quantity>
     <images>
       <image>https://3cerp.eu/api/file/280135.webp</image>
     </images>
@@ -483264,7 +483264,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>465.00</price>
     <old_price></old_price>
     <weight>37.00</weight>
-    <quantity>32</quantity>
+    <quantity>30</quantity>
     <images>
       <image>https://3cerp.eu/api/file/266023.webp</image>
     </images>
@@ -483505,7 +483505,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>479.00</price>
     <old_price></old_price>
     <weight>37.98</weight>
-    <quantity>1495</quantity>
+    <quantity>1493</quantity>
     <images>
       <image>https://3cerp.eu/api/file/266012.webp</image>
     </images>
@@ -488846,7 +488846,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>457.00</price>
     <old_price></old_price>
     <weight>26.80</weight>
-    <quantity>16</quantity>
+    <quantity>14</quantity>
     <images>
       <image>https://3cerp.eu/api/file/263011.webp</image>
     </images>
@@ -498572,7 +498572,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>160.00</price>
     <old_price></old_price>
     <weight>5.00</weight>
-    <quantity>6</quantity>
+    <quantity>8</quantity>
     <images>
       <image>https://3cerp.eu/api/file/Product_Holding_Slide.webp</image>
     </images>
@@ -500306,7 +500306,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>120.00</price>
     <old_price></old_price>
     <weight>3.50</weight>
-    <quantity>92</quantity>
+    <quantity>93</quantity>
     <images>
       <image>https://3cerp.eu/api/file/pedders-240124B.webp</image>
     </images>
@@ -549883,7 +549883,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>266.00</price>
     <old_price></old_price>
     <weight>4.00</weight>
-    <quantity>53</quantity>
+    <quantity>48</quantity>
     <images>
       <image>https://3cerp.eu/api/file/154368.webp</image>
     </images>
@@ -551735,7 +551735,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>158.00</price>
     <old_price></old_price>
     <weight>5.00</weight>
-    <quantity>37</quantity>
+    <quantity>40</quantity>
     <images>
       <image>https://3cerp.eu/api/file/153564.webp</image>
     </images>
@@ -552025,7 +552025,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>189.00</price>
     <old_price></old_price>
     <weight>3.40</weight>
-    <quantity>22</quantity>
+    <quantity>20</quantity>
     <images>
       <image>https://3cerp.eu/api/file/153240.webp</image>
     </images>
@@ -552128,7 +552128,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>151.00</price>
     <old_price></old_price>
     <weight>2.92</weight>
-    <quantity>465</quantity>
+    <quantity>461</quantity>
     <images>
       <image>https://3cerp.eu/api/file/153231.webp</image>
     </images>
@@ -552653,7 +552653,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>176.00</price>
     <old_price></old_price>
     <weight>3.10</weight>
-    <quantity>77</quantity>
+    <quantity>82</quantity>
     <images>
       <image>https://3cerp.eu/api/file/151569.jfif</image>
     </images>
@@ -554472,7 +554472,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>205.00</price>
     <old_price></old_price>
     <weight>4.00</weight>
-    <quantity>36</quantity>
+    <quantity>42</quantity>
     <images>
       <image>https://3cerp.eu/api/file/151252.jfif</image>
     </images>
@@ -555089,7 +555089,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>193.00</price>
     <old_price></old_price>
     <weight>3.50</weight>
-    <quantity>1511</quantity>
+    <quantity>1515</quantity>
     <images>
       <image>https://3cerp.eu/api/file/151241.webp</image>
     </images>
@@ -562510,7 +562510,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>121.00</price>
     <old_price></old_price>
     <weight>3.00</weight>
-    <quantity>63</quantity>
+    <quantity>62</quantity>
     <images>
       <image>https://3cerp.eu/api/file/141373.webp</image>
     </images>
@@ -562636,7 +562636,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <sku>141366</sku>
     <barcode>9341150093803</barcode>
     <title>Pedders SportsRyder Gas Shock</title>
-    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: уточнява се</strong> — артикулът се доставя по поръчка от завода</p><div itemscope itemtype="https://schema.org/Product" style="text-align: left;">
+    <description><![CDATA[<p style="margin:0 0 12px;padding:8px 12px;border-left:3px solid #C21B1B;background:#f8f9fa"><strong>Срок за доставка: 2-7 работни дни</strong></p><div itemscope itemtype="https://schema.org/Product" style="text-align: left;">
     <meta itemprop="name" content="Pedders Nitrogen Gas Charged Shock Absorber">
     <meta itemprop="brand" content="Pedders">
     <meta itemprop="description" content="Pedders Nitrogen Gas Charged shock absorbers. The ideal budget-friendly OEM replacement to restore original ride comfort and safety. 2-Year Warranty.">
@@ -562683,7 +562683,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>98.00</price>
     <old_price></old_price>
     <weight>4.50</weight>
-    <quantity>0</quantity>
+    <quantity>2</quantity>
     <images>
       <image>https://3cerp.eu/api/file/141366.webp</image>
     </images>
@@ -562697,10 +562697,10 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
         </values>
       </category_property>
       <category_property name="Срок за доставка">
-        <values><value><name>уточнява се</name></value></values>
+        <values><value><name>2-7 работни дни</name></value></values>
       </category_property>
       <category_property name="Наличност">
-        <values><value><name>По запитване</name></value></values>
+        <values><value><name>Европейски склад</name></value></values>
       </category_property>
     </category_properties>
     <brands>
@@ -562775,7 +562775,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>108.00</price>
     <old_price></old_price>
     <weight>3.50</weight>
-    <quantity>497</quantity>
+    <quantity>503</quantity>
     <images>
       <image>https://3cerp.eu/api/file/141365.webp</image>
     </images>
@@ -566564,7 +566564,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>137.00</price>
     <old_price></old_price>
     <weight>3.30</weight>
-    <quantity>19</quantity>
+    <quantity>18</quantity>
     <images>
       <image>https://3cerp.eu/api/file/135008.webp</image>
     </images>
@@ -569599,7 +569599,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>251.00</price>
     <old_price></old_price>
     <weight>9.10</weight>
-    <quantity>480</quantity>
+    <quantity>481</quantity>
     <images>
       <image>https://3cerp.eu/api/file/129236-30.webp</image>
     </images>
@@ -573385,7 +573385,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>155.00</price>
     <old_price></old_price>
     <weight>6.00</weight>
-    <quantity>106</quantity>
+    <quantity>110</quantity>
     <images>
       <image>https://3cerp.eu/api/file/129159.webp</image>
     </images>
@@ -597413,7 +597413,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>75.00</price>
     <old_price></old_price>
     <weight>3.00</weight>
-    <quantity>50</quantity>
+    <quantity>52</quantity>
     <images>
       <image>https://3cerp.eu/api/file/120287.webp</image>
     </images>
@@ -600722,7 +600722,7 @@ PBB01• Без ABS 2007 до 2012, номер на частта PBB02<br>]]></d
     <price>94.00</price>
     <old_price></old_price>
     <weight>2.12</weight>
-    <quantity>18</quantity>
+    <quantity>20</quantity>
     <images>
       <image>https://3cerp.eu/api/file/120216.webp</image>
     </images>
